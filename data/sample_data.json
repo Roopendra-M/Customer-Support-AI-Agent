@@ -1,0 +1,57 @@
+{
+    "products": [
+        {
+            "id": 1,
+            "name": "High-Performance Laptop",
+            "category": "Electronics",
+            "description": "Powerful laptop with 16GB RAM, 512GB SSD, and latest generation processor. Perfect for gaming and professional work."
+        },
+        {
+            "id": 2,
+            "name": "Wireless Noise-Canceling Headphones",
+            "category": "Electronics",
+            "description": "Over-ear headphones with active noise cancellation, 30-hour battery life, and premium sound quality."
+        },
+        {
+            "id": 3,
+            "name": "Smart Coffee Maker",
+            "category": "Home Appliances",
+            "description": "WiFi-enabled coffee maker with programmable brewing time and app control."
+        },
+        {
+            "id": 4,
+            "name": "Ergonomic Office Chair",
+            "category": "Furniture",
+            "description": "Adjustable office chair with lumbar support and breathable mesh back."
+        },
+        {
+            "id": 5,
+            "name": "Python Programming Book",
+            "category": "Books",
+            "description": "Comprehensive guide to Python programming for beginners and intermediates."
+        }
+    ],
+    "orders": [
+        {
+            "order_id": 1001,
+            "product_id": 1,
+            "user_id": 1001,
+            "status": "Shipped",
+            "delivery_date": "2023-10-25",
+            "items": [
+                "High-Performance Laptop"
+            ]
+        },
+        {
+            "order_id": 1002,
+            "product_id": 2,
+            "user_id": 1002,
+            "status": "Processing",
+            "delivery_date": "2023-10-28",
+            "items": [
+                "Wireless Headphones",
+                "Keyboard"
+            ]
+        }
+    ]
+}

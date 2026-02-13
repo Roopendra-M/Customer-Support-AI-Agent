@@ -1,0 +1,29 @@
+# Environment variables
+.env
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Virtual environments
+venv/
+env/
+ENV/
+
+# IDE
+.vscode/
+.idea/
+
+# Logs
+*.log
+app.log
+
+# Test files (optional - you may want to keep these)
+test_api.py
+list_models.py
+
+# OS files
+.DS_Store
+Thumbs.db
